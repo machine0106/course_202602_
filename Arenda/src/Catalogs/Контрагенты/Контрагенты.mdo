@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2287cf01-f880-4c92-b471-f187c99ab18d">
+  <producedTypes>
+    <objectType typeId="c4fa6725-d280-4477-b32b-03a000e01589" valueTypeId="eb017b7d-c052-463a-967e-932b121b361c"/>
+    <refType typeId="b9e9942b-379f-40f3-b294-f26c6d560b6a" valueTypeId="1a8249a6-714d-4ec9-ac43-c5df760e71c6"/>
+    <selectionType typeId="ab1413ee-4299-4780-b969-04c35b2818d5" valueTypeId="97137951-62de-4454-b872-1fa3f3f90435"/>
+    <listType typeId="e86851d1-45f3-469c-8784-b46b282b5dbc" valueTypeId="c663f3da-217d-4377-8094-e03849ffecd3"/>
+    <managerType typeId="df57b97f-306c-444c-a52f-6268b40386b6" valueTypeId="1de7cd14-6d7a-4719-a54c-f64a10be3a46"/>
+  </producedTypes>
+  <name>Контрагенты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Контрагенты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Контрагенты.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Контрагенты.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="631f593d-cf56-46f1-81db-ca07e8d8cb48">
+    <name>ВидКонтрагента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид контрагента</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидКонтрагента</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3ed53066-ebf6-4c02-9dcf-1252b1b4db30">
+  <producedTypes>
+    <selectionType typeId="209f032e-78d3-4f10-b8e9-9db500343f17" valueTypeId="d58ce207-30fd-46f4-acc7-14e0bedf811b"/>
+    <listType typeId="3d766bbc-5524-4f25-a2ef-d825f9f23287" valueTypeId="02c2ea1d-2176-40c6-9a9a-46e173f5b815"/>
+    <managerType typeId="8370af5e-6ead-45f5-8dc8-aed77e60701d" valueTypeId="b6778122-c8ff-4309-b924-6472ddd92802"/>
+    <recordSetType typeId="e10015fe-005f-4181-b4ab-b5efcbad9d1f" valueTypeId="bd9b38d0-3b0f-415f-b74b-bc01defb2d1b"/>
+    <recordKeyType typeId="02a91833-0ba1-4955-97b3-f315823d6aa6" valueTypeId="cb54a5a6-9f0b-4fc4-951d-7f305ec86224"/>
+    <recordType typeId="b62a9b2b-62b6-4911-ae9a-e8d75f75cf2d" valueTypeId="9a45ee23-b6fb-4e91-9c35-cefa4be0b4ea"/>
+  </producedTypes>
+  <name>ОстаткиТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Остатки товаров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="be989f96-0f4e-4f72-9f1d-f36c445e34ca">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="08958ab6-931a-4be1-95a5-e66b159814a9">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="92cbb7bb-86aa-4724-8085-d41e335b7ea0">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="8c80ab3d-cf8e-487f-90e4-9330051ea591">
+    <name>Склад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Склад</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Склады</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

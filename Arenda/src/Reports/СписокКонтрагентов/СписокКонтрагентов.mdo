@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fd7b70fe-a737-49c3-a71c-68a9212c1417">
+  <producedTypes>
+    <objectType typeId="7ce59c2c-7de7-4153-b2fd-569624a2799e" valueTypeId="6184a22f-1197-4719-bce5-e1c14b2e7958"/>
+    <managerType typeId="9f532ede-4ea0-40b0-b869-5195b93de6f5" valueTypeId="f0fe416d-55d9-49bd-a30b-0269792961e2"/>
+  </producedTypes>
+  <name>СписокКонтрагентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Список контрагентов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.СписокКонтрагентов.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="d6b108ea-6a47-4532-8295-424026a799cb">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

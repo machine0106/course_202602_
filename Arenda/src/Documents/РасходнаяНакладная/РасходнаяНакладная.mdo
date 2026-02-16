@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="465b97d6-1edb-4cba-9acc-22e69a6e1cc2">
+  <producedTypes>
+    <objectType typeId="3dd09e3d-80cb-4e2d-a566-110f323efe6d" valueTypeId="488fc371-b660-4ee8-b3c5-cb95db82590e"/>
+    <refType typeId="12f993c8-e481-46ba-95f7-d04057824e19" valueTypeId="3dccee16-8cdb-4b2b-9bfe-8bddb4e1090c"/>
+    <selectionType typeId="620b9360-6069-43f1-a2fd-99bab8e0f4b2" valueTypeId="8aff90a3-1d67-42ae-a781-98d93bafc384"/>
+    <listType typeId="7b86d25a-9748-4e85-917f-394ed8e19ca3" valueTypeId="5b71740d-ae0d-4e1d-9f8f-4ec52b490293"/>
+    <managerType typeId="2a27a47a-7225-49fc-81fc-a9806e9425ea" valueTypeId="732478a3-f8d3-4f82-af44-e2989c467c74"/>
+  </producedTypes>
+  <name>РасходнаяНакладная</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расходная накладная</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.РасходнаяНакладная.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+</mdclass:Document>
