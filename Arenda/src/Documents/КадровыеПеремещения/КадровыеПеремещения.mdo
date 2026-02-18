@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bdfc7176-9d10-45c7-aa3c-5113fb25b132">
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bdfc7176-9d10-45c7-aa3c-5113fb25b132">
   <producedTypes>
     <objectType typeId="acea9071-538d-4fe2-9aed-4711affc0fdd" valueTypeId="c52ff872-8ea9-4a5a-9e64-dec3596d9982"/>
     <refType typeId="8595cc73-e47b-4182-9cc8-2ec2e53585e1" valueTypeId="11213485-5b65-49cf-895e-8491dba6ba79"/>
@@ -25,4 +25,20 @@
   <autonumbering>true</autonumbering>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="cea9776d-8422-460a-8482-5f4ca7086d41">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
 </mdclass:Document>
